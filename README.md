@@ -13,6 +13,36 @@ engine, two uses:
 
 Standard library only. Python 3.9+.
 
+## See it run
+
+These come from running the CLI on the sample files in `examples/`. The two reports are the tool's Markdown output (`--out`), rendered as a page.
+
+![Collision supplement report for claim 26-114882](docs/images/collision-report.png)
+
+1. **Summary:** both estimate totals, the gap, what the findings can dispute ($717.60) and the follow-up dates counted from `--sent`.
+2. **Part type:** an OEM bumper cover written as aftermarket on the insurer's side.
+3. **Not-included operations:** calibration, blend, scan, corrosion protection, feather-prime-block and flex additive, each left off by the insurer and cited to the guide's P-pages for CCC.
+4. **Labor:** hours cut on the fender repair and four lines paid at $62 against the shop's posted $68.
+5. **Insurer-only line:** shown as info, in case it is a renamed shop line.
+
+![Coverage check ranking two quotes against a contract](docs/images/coverage-report.png)
+
+1. **Ranking:** quotes are sorted by what still blocks, so Carrier B comes first even at the higher premium.
+2. **Missing term:** Carrier B's general liability has no primary and non-contributory term.
+3. **Umbrella fill:** the GL limits are short on their own but met by the umbrella, so they show as info with a note to check the contract.
+4. **Carrier A summary:** 4 blocking gaps and it does not meet the contract.
+5. **AI exclusion:** endorsement CG 40 47 on Carrier A's GL policy is caught and blocks.
+
+![Terminal: the supplement draft, a payment reconciliation and the --strict exit code](docs/images/supplement-draft.png)
+
+1. **Draft letter:** `--draft` writes a supplement request with one numbered line per finding and its source.
+2. **Total:** the amount requested matches the report.
+3. **Draft marker:** the file stays a draft for the shop to check and send.
+4. **Payment check:** `--paid 500` reports what share of the request was paid and what is still open.
+5. **Gate:** `--strict` exits 2 when the best quote still has a blocking gap (Carrier A alone) and 0 once Carrier B is in the set.
+
+To reproduce: `pip install .`, then run the commands shown at the top of each image from the repo root.
+
 ## Why these two
 
 **Body shops.** Shops lose money on lines they never dispute: the published

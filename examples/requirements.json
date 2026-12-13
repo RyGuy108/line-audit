@@ -1,0 +1,9 @@
+{"contract": "Warehouse robot pilot MSA, exhibit C",
+ "lines": {"general_liability": {"each_occurrence": 2000000, "aggregate": 4000000},
+           "umbrella": {"each_occurrence": 5000000},
+           "tech_eo": {"each_claim": 2000000},
+           "workers_comp": {"employers_liability_each_accident": 1000000}},
+ "terms": {"general_liability": ["additional_insured", "waiver_of_subrogation",
+                                 "primary_noncontributory"]},
+ "max_deductible": {"general_liability": 25000},
+ "umbrella_fills": true}

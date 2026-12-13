@@ -1,0 +1,9 @@
+{"carrier": "Carrier A", "premium": 41000,
+ "lines": {"general_liability": {"each_occurrence": 1000000, "aggregate": 2000000,
+                                 "deductible": 10000,
+                                 "terms": ["additional_insured", "waiver_of_subrogation",
+                                           "primary_noncontributory"],
+                                 "endorsements": [{"form": "CG 40 47 01 26",
+                                                   "title": "Exclusion - Generative Artificial Intelligence"}]},
+           "umbrella": {"each_occurrence": 5000000},
+           "workers_comp": {"employers_liability_each_accident": 1000000}}}

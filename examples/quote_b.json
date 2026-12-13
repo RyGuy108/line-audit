@@ -1,0 +1,7 @@
+{"carrier": "Carrier B", "premium": 57500,
+ "lines": {"general_liability": {"each_occurrence": 1000000, "aggregate": 2000000,
+                                 "deductible": 25000,
+                                 "terms": ["additional_insured", "waiver_of_subrogation"]},
+           "umbrella": {"each_occurrence": 10000000},
+           "tech_eo": {"each_claim": 2000000},
+           "workers_comp": {"employers_liability_each_accident": 1000000}}}

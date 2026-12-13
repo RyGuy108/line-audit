@@ -1,0 +1,13 @@
+operation,description,labor_type,hours,part_type,part_price,other
+Repl,Front bumper cover,body,1.6,OEM,612.40,
+Refn,Front bumper cover,refinish,2.4,,,
+Blend,LT fender,refinish,1.2,,,
+Rpr,RT fender,body,2.5,,,
+Refn,RT fender,refinish,1.8,,,
+Feather prime block,RT fender,refinish,0.6,,,
+Flex additive,Front bumper cover,refinish,0.3,,,
+Repl,RT headlamp assy,mechanical,0.5,OEM,1180.00,
+Pre repair scan,Vehicle,mechanical,0.5,,,
+Post repair scan,Vehicle,mechanical,0.5,,,
+Calibration,Front radar,mechanical,1.0,,,
+Corrosion protection,RT fender,body,0.4,,,24.00
